@@ -1,3 +1,7 @@
+"""this validates the incoming user data 
+ensures machine sensor data sent by the user is having the 
+correct datatype and valid values"""
+
 from typing import Literal
 from pydantic import BaseModel, Field
 
