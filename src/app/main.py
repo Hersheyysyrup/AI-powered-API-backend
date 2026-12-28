@@ -11,7 +11,7 @@ from app.schemas import Reading
 
 app = FastAPI(title = "Predictive Maintenance API")
 model = joblib.load("models/failure_model.joblib")
-anomaly_model = joblib.load("models/anomaly_model,joblib")
+anomaly_model = joblib.load("models/anomaly_model.joblib")
 
 @app.post("/predict")
 def predict(reading: Reading):
